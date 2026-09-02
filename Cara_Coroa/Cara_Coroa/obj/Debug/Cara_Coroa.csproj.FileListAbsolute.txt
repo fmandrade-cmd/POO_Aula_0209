@@ -1,0 +1,10 @@
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\bin\Debug\Cara_Coroa.exe.config
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\bin\Debug\Cara_Coroa.exe
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\bin\Debug\Cara_Coroa.pdb
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.csproj.AssemblyReference.cache
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.Form1.resources
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.Properties.Resources.resources
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.csproj.GenerateResource.cache
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.csproj.CoreCompileInputs.cache
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.exe
+C:\Users\danid\OneDrive\Documentos\Programação Orientada a Objetos C#\Cara_Coroa\Cara_Coroa\obj\Debug\Cara_Coroa.pdb
